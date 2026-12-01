@@ -1,6 +1,6 @@
 # Denise and Harlyn's Team
 ## About
-We are PSHS-SRC year-9 students, Harlyn and Denise.
+This work is done by the following PSHS-SRC year-9 students, Harlyn and Denise.
 ## Members
 | Name |Role| Github Username |
 | ---- | ---- |--- |
