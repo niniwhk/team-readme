@@ -1,6 +1,7 @@
 # Denise and Harlyn's Team
 ## About
 We are Grade 9 students from Section Potassium, learning GitHub under our instructor, sir Kyle.
+This work is done by the following PSHS-SRC year-9 students, Harlyn and Denise.
 ## Members
 | Name |Role| Github Username |
 | ---- | ---- |--- |
