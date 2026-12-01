@@ -8,3 +8,8 @@ This repository is for our branching and merge conflict activity.
 | Harlyn Sales | Dev 2 | [@Treacham](https://github.com/hkbsales30-eng)|
 ## Contact
 Ask us questions through the Issues tab.
+## Learning Goals
+
+- Learn **GitHub** branching.
+- Understand pull requests.
+- Practice resolving merge conflicts.
