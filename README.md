@@ -1,6 +1,6 @@
 # Denise and Harlyn's Team
 ## About
-This repository is for our branching and merge conflict activity.
+We are PSHS-SRC year-9 students, Harlyn and Denise.
 ## Members
 | Name |Role| Github Username |
 | ---- | ---- |--- |
