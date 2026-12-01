@@ -11,10 +11,14 @@ This work is done by the following PSHS-SRC year-9 students, Harlyn and Denise.
 -Github
 -Visual Studio Code
 -Git
+## Meeting Schedule
+| Day | Time |
+|---|---|
+| Monday | 9:00 AM |
+| Wednesday | 2:00 PM |
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
-
 - Learn **GitHub** branching.
 - Understand pull requests.
 - Practice resolving merge conflicts.
