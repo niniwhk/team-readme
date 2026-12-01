@@ -7,6 +7,10 @@ This work is done by the following PSHS-SRC year-9 students, Harlyn and Denise.
 | ---- | ---- |--- |
 | Denise Musa | Dev 1 | [@nico](https://github.com/niniwhk)|
 | Harlyn Sales | Dev 2 | [@Treacham](https://github.com/hkbsales30-eng)|
+## Tools
+-Github
+-Visual Studio Code
+-Git
 ## Contact
 Ask us questions through the Issues tab.
 ## Learning Goals
